@@ -1,0 +1,21 @@
+{
+  "name": "contractor-online-presence-audit",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev": "pnpm --filter @contractor-audit/shared build && pnpm --filter @contractor-audit/audit-core build && pnpm --filter @contractor-audit/database build && pnpm --filter @contractor-audit/web dev",
+    "dev:worker": "pnpm --filter @contractor-audit/shared build && pnpm --filter @contractor-audit/audit-core build && pnpm --filter @contractor-audit/database build && pnpm --filter @contractor-audit/worker dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.53.1",
+    "@types/node": "^22.15.32",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

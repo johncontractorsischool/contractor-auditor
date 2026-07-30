@@ -1,0 +1,8 @@
+@import "tailwindcss";
+:root { --navy:#0e284a; --navy-2:#173b67; --orange:#e66b2c; --orange-dark:#c94f15; --blue:#2774ae; --cream:#fbf8f2; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:#172033; background:#f7f9fc; font-family:Arial, Helvetica, sans-serif; }
+h1,h2,h3 { letter-spacing:-.025em; }
+button,a { -webkit-tap-highlight-color:transparent; }
+::selection { background:#ffd7c2; color:#0e284a; }

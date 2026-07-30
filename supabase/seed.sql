@@ -1,0 +1,2 @@
+-- UI development data is available without credentials with NEXT_PUBLIC_DEMO_MODE=true.
+-- For a real local user: run `supabase start`, sign up in the app, then create a business.
